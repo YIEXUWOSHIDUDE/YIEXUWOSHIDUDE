@@ -1,0 +1,6 @@
+Skill Icons by tandpfun, MIT.
+https://github.com/tandpfun/skill-icons/tree/main/icons
+See LICENSE.txt for the full license.
+
+Layout inspired by Rahul Jain’s GitHub Profile README Generator.
+https://github.com/rahuldkjain/github-profile-readme-generator
